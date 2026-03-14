@@ -9,8 +9,8 @@ El objetivo es aplicar los conocimientos sobre **componentes**, **maquetación**
 
 ### 🧩 Vista previa del proyecto
 
-![Vista previa del componente](qr-code/public/Captura-desktop.png)
-![Vista previa del componente](qr-code/public/Captura-movil.png)
+![Vista previa del componente](/qr-code/public/Captura-desktop.png)
+![Vista previa del componente](/qr-code/public/Captura-movil.png)
 ---
 
 ### 🔗 Enlaces del proyecto
@@ -50,7 +50,6 @@ Además, practiqué la estructura responsiva para que el componente se vea corre
 
 En futuros proyectos me gustaría seguir practicando y mejorando en los siguientes aspectos:
 
-**Ejemplo:**
 - Mejorar la organización y reutilización de componentes en Astro.  
 - Practicar más el diseño responsivo para diferentes tamaños de pantalla.  
 - Mejorar la accesibilidad de los componentes (uso correcto de alt, etiquetas semánticas, etc.).  
