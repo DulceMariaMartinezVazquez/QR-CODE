@@ -9,14 +9,14 @@ El objetivo es aplicar los conocimientos sobre **componentes**, **maquetación**
 
 ### 🧩 Vista previa del proyecto
 
-![Vista previa del componente](./screenshot.jpg)
-
+![Vista previa del componente](qr-code/public/Captura-desktop.png)
+![Vista previa del componente](qr-code/public/Captura-movil.png)
 ---
 
 ### 🔗 Enlaces del proyecto
 
-- **Repositorio en GitHub:** [Agrega aquí la URL de tu repositorio](https://github.com/)
-- **Sitio desplegado (opcional):** [Agrega aquí la URL del proyecto desplegado, si usaste Vercel o Netlify](https://)
+- **Repositorio en GitHub:** [Repositorio Git](https://github.com/DulceMariaMartinezVazquez/QR-CODE)
+- **Sitio desplegado (opcional):** [Deploy Vercel](https://qr-code-gules-ten.vercel.app)
 
 ---
 
